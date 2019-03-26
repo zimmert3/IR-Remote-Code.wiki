@@ -1,0 +1,1 @@
+This project contains sample code that could be used with Arduino to turn on or off and LED using an IR remote and an IR receiver. 
